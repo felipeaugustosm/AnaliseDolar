@@ -1,0 +1,14 @@
+Series: log_dolar 
+ARIMA(4,1,0) with drift 
+
+Coefficients:
+         ar1      ar2      ar3      ar4  drift
+      0.0670  -0.0187  -0.0066  -0.0404  3e-04
+s.e.  0.0155   0.0155   0.0155   0.0155  1e-04
+
+sigma^2 = 7.445e-05:  log likelihood = 13881
+AIC=-27749.99   AICc=-27749.97   BIC=-27711.99
+
+Training set error measures:
+                       ME        RMSE         MAE          MPE      MAPE      MASE          ACF1
+Training set 4.293269e-07 0.008622045 0.006221766 -0.001684769 0.5623238 0.9975135 -0.0003524857

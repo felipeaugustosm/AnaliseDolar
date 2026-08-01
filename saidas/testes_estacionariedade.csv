@@ -1,0 +1,5 @@
+"serie","teste","estatistica","p_valor"
+"Dólar (nível)","ADF",-2.34193777120137,0.433545425275725
+"Dólar (nível)","KPSS",35.6437727553131,0.01
+"Retornos","ADF",-15.5036649310021,0.01
+"Retornos","KPSS",0.153179554885556,0.1
